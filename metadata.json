@@ -1,0 +1,8 @@
+
+{
+  "name": "VoxVeritas: Forensic Audio Deepfake Detector",
+  "description": "An advanced AI-powered forensic tool to detect synthetic speech and deepfakes in multiple languages including Tamil, Hindi, Malayalam, Telugu, and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
